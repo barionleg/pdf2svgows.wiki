@@ -16,4 +16,9 @@ To cross compile for Windows under Linux, simply install the relevant cross-comp
 Note : This build is provided AS IS and JALIOS SA will not do any support about that. 
 
 
-Despite our efforts to recompile this program, it is still unstable (crashing with some files). We finally solved the problem by using a bash script (available at https://community.jalios.com/pdf2svg ) that iterates (each page) on "pdftocairo.exe" (from http://blog.alivate.com.au/poppler-windows/ ).
+Despite our efforts to recompile this program, it is still unstable (crashing with some files). We finally solved the problem by using a bash script (available at https://community.jalios.com/pdf2svg ) that iterates (each page) on "pdftocairo.exe" (from http://blog.alivate.com.au/poppler-windows/ ). No more that blog so here are what they talk about:
+
+# [READ BLOg content](https://github.com/barionleg/pdf2svgows/blob/master/blog.md)
+
+C++ dll exe MSVC PDF PDF to Image PDF to SVG PDF to Text PDFToCairo PDFToHTML PDFToText PDFToXML Poppler Win32 Windows
+
