@@ -24,6 +24,8 @@ Despite our efforts to recompile this program, it is still unstable (crashing wi
 
 C++ dll exe MSVC PDF PDF to Image PDF to SVG PDF to Text PDFToCairo PDFToHTML PDFToText PDFToXML Poppler Win32 Windows
 
+lokally: L:\Clones_github\Cuneiform_Enmerkar\Zh\Pdf2
 
+https://github.com/barionleg/pdf2svgows/releases/tag/v0.0
 
 ![image](https://github.com/user-attachments/assets/ab8176bc-ad15-45d4-9156-09fa5718e3f7)
