@@ -1,5 +1,23 @@
-[Welcome to the pdf2svgows wiki!
-](https://github.com/barionleg/pdf2svgows/wiki/Hom)
+[Welcome to the pdf2svgows wiki!](https://github.com/barionleg/pdf2svgows/wiki/Hom)
+
+win11 succseed by this way:
+
+```
+.\pdf2svg.exe input.pdf  output.svg
+
+```
+
+![image](https://github.com/user-attachments/assets/451a0ae1-b660-49be-9947-9d9cf07992ec)
+
+___
+
+on the blog turtorial
+
+```
+pdf2svg <input.pdf> <output.svg> [<page no of pdf or "all">]
+
+```
+
 
 online tool if something: https://tools.pdf24.org/en/pdf-to-svg
 
